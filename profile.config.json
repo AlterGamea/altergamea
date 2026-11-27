@@ -1,11 +1,11 @@
 {
   "$schema": "./profile.schema.json",
   "profile": {
-    "name": "Your Name",
-    "username": "yourusername",
+    "name": "Dimas Zaid Abdullah",
+    "username": "AlterGamea",
     "headline": "AI Engineer & Product Builder",
-    "affiliation": "Your University or Company",
-    "location": "City, Country",
+    "affiliation": "SMK TI MUHAMMADIYAH CIKAMPEK",
+    "location": "Indonesia",
     "status": "Learning / Building / Shipping",
     "about": [
       "I build practical systems at the intersection of artificial intelligence, software engineering, and products people can trust.",
@@ -35,7 +35,7 @@
   "projects": [
     {
       "name": "Project One",
-      "url": "https://github.com/yourusername/project-one",
+      "url": "https://github.com/AlterGamea/project-one",
       "homepage": "",
       "focus": "Primary project focus",
       "summary": "A concise explanation of what the project does and why it matters.",
@@ -43,7 +43,7 @@
     },
     {
       "name": "Project Two",
-      "url": "https://github.com/yourusername/project-two",
+      "url": "https://github.com/AlterGamea/project-two",
       "homepage": "",
       "focus": "Secondary project focus",
       "summary": "A second project that supports the professional direction of this profile.",
@@ -60,10 +60,17 @@
   "links": [
     {
       "label": "GitHub",
-      "value": "yourusername",
-      "url": "https://github.com/yourusername",
+      "value": "AlterGamea",
+      "url": "https://github.com/AlterGamea",
       "logo": "github",
       "color": "0B1220"
+    },
+    {
+      "label": "Website",
+      "value": "Visit",
+      "url": "https://github.com/AlterGamea",
+      "logo": "",
+      "color": "0891B2"
     }
   ],
   "activity": {
